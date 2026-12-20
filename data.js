@@ -76,15 +76,6 @@ window.SITE = {
     { kind: "study", from: "2006", to: "2018", role: "School", org: "Kendriya Vidyalaya Rubber Board, Kottayam" }
   ],
 
-  // Profile page: opens when someone clicks your name in the top-left corner.
-  // Each section's text is a list of paragraphs. Leave it empty to show "Content coming soon".
-  profile: [
-    { title: "About", text: [] },
-    { title: "My work and research", text: [] },
-    { title: "My background and history", text: [] },
-    { title: "My intellectual communities", text: [] }
-  ],
-
   // "My background" section on the main page (paragraphs).
   background: [
     ["I am pursuing my Ph.D in Social Psychology at the IITB-Monash Research Academy, a joint program of ", { label: "IIT Bombay", url: "https://www.iitb.ac.in/" }, " and ", { label: "Monash University", url: "https://www.monash.edu/" }, ". I received my M.Sc in Applied Psychology from the ", { label: "Central University of Tamil Nadu", url: "https://cutn.ac.in/" }, ", where I graduated as a gold medalist, and my B.A. in Psychology, Journalism and English Literature from Bangalore University."],
