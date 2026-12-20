@@ -5,8 +5,9 @@
 
 window.SITE = {
   name: "Anjaly Mathew",
+  nameLocal: "അഞ്ജലി മാത്യു",
   role: "Psychologist · PhD candidate, IITB-Monash Research Academy",
-  tagline: "I study why so many Indian women stay out of paid work, and what would help them choose it.",
+  tagline: "",
   email: "anjaly.mathew@monash.edu",
   // Put your photo next to index.html (e.g. photo.jpg) and write its name here.
   // Leave as "" to show your initial instead.
@@ -16,10 +17,10 @@ window.SITE = {
     { label: "Google Scholar", url: "https://scholar.google.com/citations?user=Noz4IzgAAAAJ&hl=en" }
   ],
 
-  // "Right now" strip: update it every month or so.
-  now: [
-    "PhD: mapping what shapes Indian women's decisions about paid work",
-    "Researching how pet owners see cultivated-meat pet food at Cytofarms"
+  // "About" section on the main page: a list of paragraphs.
+  about: [
+    [{ label: "Hello there!", url: "https://youtu.be/rEq1Z0bjdwc" }, " I am Anjaly Mathew, and I am currently a Psychology Ph.D candidate at the ", { label: "IIT Bombay-Monash Research Academy", url: "https://www.iitbmonash.org/" }, "."],
+    "My research explores a simple but deeply layered question: why do so many Indian women remain outside the paid workforce? What factors underlie their decision-making regarding labour force participation? Using a mixed-methods approach, I aim to map the structural, cultural, and psychological factors shaping women’s work decisions in India and Australia. My goal is to translate these insights into actionable strategies that support gender-inclusive policies in the workplace."
   ],
 
   intro: "",
@@ -39,15 +40,15 @@ window.SITE = {
   // The archive. type is one of: paper, research, wip, talk, poster, teaching, writing
   works: [
     { type: "wip", year: 2026, title: "Women's labour force participation in India and Australia: a mixed-methods study", venue: "PhD thesis, IITB-Monash Research Academy", status: "In progress" },
-    { type: "research", year: 2026, title: "Voice and Belonging: Self-Silencing among Immigrant Nurses in Australia", venue: "Qualitative research project.\nPresented at the Australian and New Zealand Academy of Management (ANZAM) Conference 2026.", status: "Nominated for Best Submission" },
+    { type: "research", year: 2026, title: "Voice and Belonging: Self-Silencing among Immigrant Nurses in Australia", venue: "Qualitative research project. Presented at the Australian and New Zealand Academy of Management (ANZAM) Conference 2026.", status: "Nominated for Best Submission" },
     { type: "teaching", year: 2026, title: "Introduction to Psychological Inquiry", venue: "Teaching Associate, Monash University, Semester 2", status: "Teaching Excellence" },
     { type: "teaching", year: 2026, title: "Foundations in Psychology", venue: "Teaching Associate, Monash University, Semester 1" },
     { type: "teaching", year: 2025, title: "Psychology of Health", venue: "Teaching Assistant, IIT Bombay, Autumn Semester 2025" },
     { type: "teaching", year: 2025, title: "Introduction to Psychology", venue: "Teaching Assistant, IIT Bombay, Spring Semester 2025" },
     { type: "teaching", year: 2024, title: "Organisational Behaviour courses: Psychology-I, Individual Dynamics, Interpersonal and Group Processes; Happiness, Emotional Intelligence and Authentic Living", venue: "Academic Associate, IIM Ahmedabad" },
-    { type: "research", year: 2023, title: "A meta-analysis on the relationship between personality traits and pilot training success and performance", links: [{ label: "Google Scholar", url: "https://scholar.google.com/citations?user=Noz4IzgAAAAJ&hl=en" }] },
-    { type: "research", year: 2023, title: "Investigating the lives of university students diagnosed with polycystic ovary syndrome: a qualitative study", venue: "Central University of Tamil Nadu", links: [{ label: "Google Scholar", url: "https://scholar.google.com/citations?user=Noz4IzgAAAAJ&hl=en" }] },
-    { type: "writing", year: 2019, title: "Flash Light: an article on the Indian Music Experience museum, Bangalore", venue: "Eureka Publications" }
+    { type: "research", year: 2023, title: "A meta-analysis on the relationship between personality traits and pilot training success and performance" },
+    { type: "research", year: 2023, title: "Investigating the lives of university students diagnosed with polycystic ovary syndrome: a qualitative study", venue: "Central University of Tamil Nadu" },
+    { type: "writing", year: 2019, title: "Flash Light: an article on the Indian Music Experience museum, Bangalore", venue: "Eureka Publications, Bangalore" }
   ],
 
   // Selected research communication (conference papers and posters), newest first.
@@ -75,6 +76,21 @@ window.SITE = {
     { kind: "study", from: "2006", to: "2018", role: "School", org: "Kendriya Vidyalaya Rubber Board, Kottayam" }
   ],
 
-  // Short "Beyond the PhD" paragraph near the end of the page.
-  beyond: "I volunteer with the Monash Graduate Association and have taught school students with CRY. I speak Malayalam, English, Hindi and some Tamil."
+  // Profile page: opens when someone clicks your name in the top-left corner.
+  // Each section's text is a list of paragraphs. Leave it empty to show "Content coming soon".
+  profile: [
+    { title: "About", text: [] },
+    { title: "My work and research", text: [] },
+    { title: "My background and history", text: [] },
+    { title: "My intellectual communities", text: [] }
+  ],
+
+  // "My background" section on the main page (paragraphs).
+  background: [
+    ["I am pursuing my Ph.D in Social Psychology at the IITB-Monash Research Academy, a joint program of ", { label: "IIT Bombay", url: "https://www.iitb.ac.in/" }, " and ", { label: "Monash University", url: "https://www.monash.edu/" }, ". I received my M.Sc in Applied Psychology from the ", { label: "Central University of Tamil Nadu", url: "https://cutn.ac.in/" }, ", where I graduated as a gold medalist, and my B.A. in Psychology, Journalism and English Literature from Bangalore University."],
+    ["Before starting my Ph.D, I spent a year as an Academic Associate at the ", { label: "Indian Institute of Management Ahmedabad", url: "https://www.iima.ac.in/" }, ", where I supported research for the Indian adaptation of an organisational theory textbook and assisted in four Organizational Behaviour courses. Earlier, I was a Research Trainee at the ", { label: "Defence Institute of Psychological Research (DIPR)", url: "https://www.drdo.gov.in/drdo/labs-and-establishments/defence-institute-psychological-research-dipr" }, ", the psychology lab of the Defence Research and Development Organisation (DRDO) in Delhi, where I carried out a meta-analysis research project on personality and pilot training performance. At Monash, I have taught as a sessional lecturer in Psychological Sciences, where I was recognised for Education Excellence by the Monash Education Academy."]
+  ],
+
+  // Short "Beyond PhD" paragraph near the end of the page.
+  beyond: "I volunteer with the Monash Graduate Association and have taught school students with Child Rights and You (CRY). I speak Malayalam, English, Hindi and some Tamil."
 };
