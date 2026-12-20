@@ -313,8 +313,7 @@ body.comms .site{display:none}
   const chips = [["all", "All", S.works.length]].concat(
     Object.entries(TYPES).map(([k, v]) => [k, v, S.works.filter(w => w.type === k).length]).filter(c => c[2]));
   $("chips").innerHTML = chips.map(([k, v, n]) =>
-    `<button class="chip" data-k="${k}" aria-pressed="${k === "all"}">${v}<small>${n}</small></button>`).join("") +
-    `<input id="q" type="search" placeholder="Search titles, venues, co-authors" aria-label="Search work">`;
+    `<button class="chip" data-k="${k}" aria-pressed="${k === "all"}">${v}<small>${n}</small></button>`).join("");
 
   const match = w => (filter === "all" || w.type === filter) &&
     (!q || [w.title, w.venue, w.with, w.status].join(" ").toLowerCase().includes(q));
@@ -338,7 +337,6 @@ body.comms .site{display:none}
     document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c === b));
     draw();
   });
-  $("q").addEventListener("input", e => { q = e.target.value.trim().toLowerCase(); draw(); });
   draw();
 
   const me = /Mathew, A\./;
