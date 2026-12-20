@@ -154,6 +154,9 @@ footer .wrap{border-top:1px solid var(--line);padding-top:20px;display:flex;just
 .key span.s::before{border-color:var(--sky2);background:var(--sky2)}
 @media(max-width:600px){.tl::before{left:7px}.tl li{grid-template-columns:minmax(0,1fr);gap:2px;padding-left:34px}.tl li::after{left:0}.tl .when{text-align:left}}
 
+/* justified body text (even left and right edges) */
+.aboutme p,.intro,.tl p,.pts,.psec .body p,.comm .k,.item .m{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+
 /* profile view (opens from the name in the top-left corner) */
 #profile,#journey,#commview,#workview{display:none}
 body.wk #workview{display:block}
