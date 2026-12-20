@@ -41,7 +41,7 @@ window.SITE = {
   works: [
     { type: "wip", year: 2026, title: "Women's labour force participation in India and Australia: a mixed-methods study", venue: "PhD thesis, IITB-Monash Research Academy", status: "In progress" },
     { type: "research", year: 2026, title: "Voice and Belonging: Self-Silencing among Immigrant Nurses in Australia", venue: "Qualitative research project. Presented at the Australian and New Zealand Academy of Management (ANZAM) Conference 2026.", status: "Nominated for Best Submission" },
-    { type: "teaching", year: 2026, title: "Introduction to Psychological Inquiry", venue: "Teaching Associate, Monash University, Semester 2", status: "Teaching Excellence" },
+    { type: "teaching", year: 2026, title: "Introduction to Psychological Inquiry", venue: "Teaching Associate, Monash University, Semester 2", status: "Nominated for Teaching Excellence" },
     { type: "teaching", year: 2026, title: "Foundations in Psychology", venue: "Teaching Associate, Monash University, Semester 1" },
     { type: "teaching", year: 2025, title: "Psychology of Health", venue: "Teaching Assistant, IIT Bombay, Autumn Semester 2025" },
     { type: "teaching", year: 2025, title: "Introduction to Psychology", venue: "Teaching Assistant, IIT Bombay, Spring Semester 2025" },
