@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anjaly Mathew · Research</title>
+<meta name="claude:search" content="A personal academic website for a psychology PhD researcher studying women and work. Visitors read research themes, a featured project, a career timeline, and browse a filterable archive of papers, work in progress, talks, posters, teaching and writing. Clean white with light blue accents with a large arched portrait photo, large serif headings, like an editorial portfolio.">
+<meta name="description" content="Psychologist and PhD candidate at the IITB-Monash Research Academy studying women's labour force participation in India and Australia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+--bg:#ffffff;
+--ink:#0f1d3a;
+--soft:#4b5a78;
+--sky:#e3f0ff;
+--sky2:#c9e2ff;
+--acc:#1f5fe0;
+--onacc:#ffffff;
+--line:#d4e3f7}
+html,body{background:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--acc)}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h2{font-size:clamp(34px,5vw,52px)}
+h3{font-size:28px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(56px,8vw,96px) 0}
+button,input{font:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+
+/* nav */
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
+header .me{font-family:"Instrument Serif",serif;font-size:24px;color:var(--ink);text-decoration:none}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:99px;font-size:15px}
+nav a:hover{background:var(--sky)}
+
+/* hero */
+.hero{background:var(--bg);padding:clamp(40px,7vw,88px) 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero .role{font-size:15px;color:var(--soft);margin:0 0 14px}
+.hero h1{font-size:clamp(52px,9vw,104px);letter-spacing:-.01em}
+.hero h1 i{font-style:inherit}
+.hero p.tag{font-size:clamp(18px,2.2vw,22px);line-height:1.45;max-width:32ch;margin:22px 0 30px;color:var(--soft)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:99px;font-weight:600;text-decoration:none;border:2px solid var(--acc)}
+.btn.solid{background:var(--acc);color:var(--onacc)}
+.btn.ghost{color:var(--acc);background:var(--bg)}
+.photo{aspect-ratio:4/5;border-radius:200px 200px 28px 28px;background:var(--sky2);overflow:hidden;display:grid;place-items:center;color:var(--acc);font-family:"Instrument Serif",serif;font-size:140px;border:8px solid var(--bg);box-shadow:0 20px 50px -20px rgba(31,95,224,.35)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.photo{max-width:300px}}
+
+/* now band */
+.now{background:var(--bg);color:var(--ink);padding:22px 0;border-block:1px solid var(--line)}
+.now .wrap{display:flex;gap:12px 28px;align-items:baseline;flex-wrap:wrap}
+.now b{font-family:"Instrument Serif",serif;font-weight:400;font-size:28px}
+.now ul{display:flex;flex-wrap:wrap;gap:8px 28px;margin:0;padding:0;list-style:none}
+.now li::before{content:"●";font-size:9px;vertical-align:3px;margin-right:9px;color:var(--acc)}
+
+/* keywords */
+.kw{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:24px 0 0;padding:0}
+.kw li{background:var(--sky);border:1.5px solid var(--sky2);color:var(--ink);border-radius:99px;padding:8px 16px;font-weight:500;font-size:15.5px}
+
+/* themes */
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:36px}
+@media(max-width:820px){.grid3{grid-template-columns:minmax(0,1fr)}}
+.theme{border-top:2px solid var(--ink);padding-top:18px}
+.theme span{font-family:"Instrument Serif",serif;font-style:italic;font-size:22px;color:var(--acc)}
+.theme p{color:var(--soft);margin:10px 0 0}
+.intro{max-width:62ch;color:var(--soft);font-size:18px;margin:16px 0 0}
+
+/* featured */
+.feat{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end;background:var(--bg);border:1.5px solid var(--sky2);border-radius:28px;padding:clamp(28px,5vw,56px);margin-top:36px}
+.feat .k{display:inline-block;background:var(--acc);color:var(--onacc);font-size:14px;font-weight:600;border-radius:99px;padding:4px 12px;margin-bottom:18px}
+.feat h3{font-size:clamp(30px,4vw,46px)}
+.feat p{margin:0 0 22px;font-size:17.5px;color:var(--soft)}
+@media(max-width:820px){.feat{grid-template-columns:minmax(0,1fr)}}
+
+/* archive */
+#work{background:var(--bg)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:32px 0 12px;align-items:center}
+.chip{min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.chip small{opacity:.65;margin-left:6px}
+#q{min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-size:16px;flex:1 1 200px;max-width:320px;margin-left:auto}
+.yr{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;border-top:2px solid var(--ink);padding:18px 0 6px}
+.yr>h3{font-size:40px;color:var(--acc)}
+@media(max-width:600px){.yr{grid-template-columns:minmax(0,1fr)}}
+.item{display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}
+.type{font-size:13.5px;font-weight:600;color:var(--soft);padding-top:3px}
+.item .t{font-weight:600;font-size:17.5px}
+.item .m{color:var(--soft);font-size:15px}
+.st{display:inline-block;font-size:13px;font-weight:600;padding:1px 10px;border-radius:99px;background:var(--sky2);color:var(--ink);margin-left:8px;vertical-align:2px}
+.ls{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:4px;font-size:15px}
+.empty{color:var(--soft);padding:24px 0}
+.note{font-size:13.5px;color:var(--soft);margin-top:18px}
+
+/* about */
+.about{background:var(--bg);border-top:1px solid var(--line)}
+.bio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
+.bio h4{margin:0 0 6px;font-size:15px;color:var(--acc)}
+.bio p{margin:0;color:var(--soft)}
+@media(max-width:820px){.bio{grid-template-columns:minmax(0,1fr)}}
+
+/* contact */
+.contact{background:var(--bg)}
+.mail{font-family:"Instrument Serif",serif;font-size:clamp(30px,6vw,64px);display:inline-block;margin:18px 0 28px;text-decoration-color:var(--sky2);text-decoration-thickness:4px;text-underline-offset:8px;overflow-wrap:anywhere}
+.soc{display:flex;flex-wrap:wrap;gap:10px}
+.soc a{border:1.5px solid var(--line);border-radius:99px;padding:10px 18px;text-decoration:none}
+.soc a:hover{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+footer{color:var(--soft);font-size:14px;padding:0 0 32px}
+footer .wrap{border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* communications */
+.comm{list-style:none;margin:32px 0 0;padding:0}
+.comm li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:8px 40px;padding:18px 0;border-top:1px solid var(--line)}
+.comm li:last-child{border-bottom:1px solid var(--line)}
+.comm .d{font-size:14.5px;font-weight:600;color:var(--soft);padding-top:2px}
+.comm .t{font-weight:600;font-size:17.5px;margin:2px 0 4px}
+.comm .a,.comm .k{color:var(--soft);font-size:15px}
+.comm .a b{color:var(--ink)}
+@media(max-width:600px){.comm li{grid-template-columns:minmax(0,1fr)}}
+
+/* career timeline */
+.tl{list-style:none;margin:40px 0 0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:150px;top:8px;bottom:8px;width:2px;background:var(--sky2)}
+.tl li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:40px;padding:0 0 34px;position:relative}
+.tl li::after{content:"";position:absolute;left:143px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
+.tl li.study::after{border-color:var(--sky2);background:var(--sky2)}
+.tl .when{font-size:14.5px;font-weight:600;color:var(--soft);text-align:right;padding-top:2px}
+.tl h3{font-size:30px}
+.tl .org{font-weight:600;color:var(--acc);margin:4px 0 6px}
+.tl p{margin:0;color:var(--soft)}
+.pts{margin:0;padding:0;list-style:none;color:var(--soft);max-width:62ch}.pts li{margin:0 0 8px}
+.key{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;color:var(--soft);margin-top:14px}
+.key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;border:3px solid var(--acc);margin-right:8px;vertical-align:-2px}
+.key span.s::before{border-color:var(--sky2);background:var(--sky2)}
+@media(max-width:600px){.tl::before{left:7px}.tl li{grid-template-columns:minmax(0,1fr);gap:2px;padding-left:34px}.tl li::after{left:0}.tl .when{text-align:left}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="me" href="#top" id="navname">Anjaly Mathew</a>
+    <nav>
+      <a href="#research">Research</a>
+      <a href="#work">Work</a>
+      <a href="#talks">Talks</a>
+      <a href="#career">Journey</a>
+      <a href="#about">Beyond</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1 id="name">Anjaly <i>Mathew</i></h1>
+      <p class="tag" id="tagline"></p>
+      <div class="btns">
+        <a class="btn solid" href="#work">See my work</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+
+    <div class="photo" id="photo" aria-hidden="true">A</div>
+  </div>
+</div>
+
+<div class="now" aria-label="What I'm working on right now">
+  <div class="wrap"><b>Right now</b><ul id="now"></ul></div>
+</div>
+
+<section id="research">
+  <div class="wrap">
+    <h2>Research interests</h2>
+    <ul class="kw" id="kw"></ul>
+    <div class="grid3" id="themes"></div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Work</h2>
+
+    <div class="feat" id="feat"></div>
+
+    <div class="bar" role="toolbar" aria-label="Filter work by type" id="chips"></div>
+    <div id="list"></div>
+  </div>
+</section>
+
+<section id="talks" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <h2>Selected research communication</h2>
+    <ol class="comm" id="comm"></ol>
+  </div>
+</section>
+
+<section id="career" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <h2>The road so far</h2>
+    <div class="key"><span>Work</span><span class="s">Study</span></div>
+    <ol class="tl" id="tl"></ol>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <h2>Beyond the PhD</h2>
+    <p class="intro" id="bio"></p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Say hello</h2>
+    <p style="margin:12px 0 0;color:var(--soft)">Happy to talk about collaborations and research on women and work.</p>
+    <a class="mail" id="mail" href="#"></a>
+    <div class="soc" id="soc"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span id="copy"></span>
+    <span>Hand-built, hosted on GitHub Pages</span>
+  </div>
+</footer>
+
+<script src="photo.js"></script>
+<script src="data.js"></script>
+<script>
+{
+  const S = window.SITE;
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const url = u => /^(https?:|mailto:|#|[\w./-]+$)/i.test(u || "") ? u : "#";
+  const $ = id => document.getElementById(id);
+  const linkList = ls => (ls || []).map(l => `<a href="${esc(url(l.url))}">${esc(l.label)}</a>`).join("");
+
+  const parts = S.name.split(" ");
+  const last = parts.pop();
+  $("name").innerHTML = `${esc(parts.join(" "))} <i>${esc(last)}</i>`;
+  $("navname").textContent = S.name;
+  document.title = S.name + " · Research";
+  const ph = $("photo");
+  if (S.photo) { const im = new Image(); im.alt = S.name; im.src = S.photo; im.onload = () => { ph.textContent = ""; ph.append(im); ph.removeAttribute("aria-hidden"); }; }
+  else ph.textContent = S.name[0];
+  $("tagline").textContent = S.tagline;
+  $("kw").innerHTML = (S.keywords || []).map(k => `<li>${esc(k)}</li>`).join("");
+  $("now").innerHTML = S.now.map(n => `<li>${esc(n)}</li>`).join("");
+  $("themes").innerHTML = S.themes.map((t, i) =>
+    `<div class="theme"><h3>${esc(t.title)}</h3><p>${esc(t.text)}</p></div>`).join("");
+
+  const f = S.featured;
+  $("feat").innerHTML = `<div><span class="k">Featured · ${esc(f.kind)}</span><h3>${esc(f.title)}</h3></div>
+    <div><p>${esc(f.blurb)}</p><div class="btns">${(f.links||[]).map((l,i) =>
+      `<a class="btn ${i ? "ghost" : "solid"}" href="${esc(url(l.url))}">${esc(l.label)}</a>`).join("")}</div></div>`;
+
+  const TYPES = { paper: "Paper", research: "Research", wip: "In progress", talk: "Talk", poster: "Poster", teaching: "Teaching", writing: "Writing" };
+  let filter = "all", q = "";
+
+  const chips = [["all", "All", S.works.length]].concat(
+    Object.entries(TYPES).map(([k, v]) => [k, v, S.works.filter(w => w.type === k).length]).filter(c => c[2]));
+  $("chips").innerHTML = chips.map(([k, v, n]) =>
+    `<button class="chip" data-k="${k}" aria-pressed="${k === "all"}">${v}<small>${n}</small></button>`).join("") +
+    `<input id="q" type="search" placeholder="Search titles, venues, co-authors" aria-label="Search work">`;
+
+  const match = w => (filter === "all" || w.type === filter) &&
+    (!q || [w.title, w.venue, w.with, w.status].join(" ").toLowerCase().includes(q));
+
+  function draw() {
+    const rows = S.works.filter(match).sort((a, b) => b.year - a.year);
+    if (!rows.length) { $("list").innerHTML = `<p class="empty">Nothing matches that yet.</p>`; return; }
+    const years = [...new Set(rows.map(r => r.year))];
+    $("list").innerHTML = years.map(y => `<div class="yr"><h3>${esc(y)}</h3><div>${
+      rows.filter(r => r.year === y).map(w => `<article class="item">
+        <div class="type">${esc(TYPES[w.type] || w.type)}</div>
+        <div><div class="t">${esc(w.title)}${[].concat(w.status || []).map(s => `<span class="st">${esc(s)}</span>`).join("")}</div>
+        <div class="m">${[w.with && "with " + esc(w.with), esc(w.venue).replace(/\n/g, "<br>")].filter(Boolean).join(" · ")}</div>
+        ${w.links ? `<div class="ls">${linkList(w.links)}</div>` : ""}</div>
+      </article>`).join("")}</div></div>`).join("");
+  }
+
+  $("chips").addEventListener("click", e => {
+    const b = e.target.closest(".chip"); if (!b) return;
+    filter = b.dataset.k;
+    document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c === b));
+    draw();
+  });
+  $("q").addEventListener("input", e => { q = e.target.value.trim().toLowerCase(); draw(); });
+  draw();
+
+  const me = /Mathew, A\./;
+  const dot = t => /[.!?]$/.test(t || "") ? t : (t || "") + ".";
+  $("comm").innerHTML = (S.communications || []).map(c => `<li><div class="d">${esc(c.date)}</div><div>
+    <div class="a">${esc(c.authors).replace(me, m => `<b>${m}</b>`)}</div>
+    <div class="t">${esc(dot(c.title))}</div>
+    <div class="k">${esc(dot(c.kind))}</div>${c.note ? `<span class="st" style="margin:8px 0 0">${esc(c.note)}</span>` : ""}</div></li>`).join("");
+  $("tl").innerHTML = (S.career || []).map(c => `<li class="${c.kind === "study" ? "study" : ""}">
+    <div class="when">${esc(c.from)}${c.to ? " – " + esc(c.to) : ""}</div>
+    <div><h3>${esc(c.role)}</h3><div class="org">${esc(c.org)}${c.place ? " · " + esc(c.place) : ""}</div>${c.text ? `<p>${[].concat(c.text).map(t => typeof t === "string" ? esc(t) : t.br ? "<br>" : t.em ? `<em>${esc(t.em)}</em>` : `<a href="${esc(url(t.url))}">${esc(t.label)}</a>`).join("")}</p>` : ""}${c.points ? `<ul class="pts">${c.points.map(p => `<li>${[].concat(p).map(t => typeof t === "string" ? esc(t) : t.br ? "<br>" : t.em ? `<em>${esc(t.em)}</em>` : `<a href="${esc(url(t.url))}">${esc(t.label)}</a>`).join("")}</li>`).join("")}</ul>` : ""}${c.links ? `<div class="ls">${linkList(c.links)}</div>` : ""}</div></li>`).join("");
+  $("bio").textContent = S.beyond || "";
+  $("mail").textContent = S.email;
+  $("mail").href = "mailto:" + S.email;
+  $("soc").innerHTML = linkList(S.links);
+  $("copy").textContent = `© ${new Date().getFullYear()} ${S.name}`;
+
+  addEventListener("claude:export", e => e.detail.setRows("#list", S.works.map(w => ({
+    Year: String(w.year), Type: TYPES[w.type] || w.type, Title: w.title, With: w.with || "",
+    Venue: w.venue || "", Status: w.status || "", Links: (w.links || []).map(l => l.label + ": " + l.url).join("; ")
+  }))));
+}
+</script>
+</body>
+</html>
