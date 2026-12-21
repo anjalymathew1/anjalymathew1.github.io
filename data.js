@@ -46,7 +46,7 @@ window.SITE = {
     { type: "teaching", year: 2025, title: "Psychology of Health", venue: "Teaching Assistant, IIT Bombay, Autumn Semester 2025" },
     { type: "teaching", year: 2025, title: "Introduction to Psychology", venue: "Teaching Assistant, IIT Bombay, Spring Semester 2025" },
     { type: "research", year: 2024, title: "Research assistance for the Indian adaptation of the textbook ‘Organizational Theory, Design and Change’ (Jones, Gupta and Gopakumar)", venue: "Prepared case studies for chapters of the textbook.\nAcademic Associate, IIM Ahmedabad", links: [{ label: "View the book", url: "https://www.amazon.com/dp/B0D9XYGS1N" }] },
-    { type: "teaching", year: 2024, title: "Organisational Behaviour courses: Psychology-I, Individual Dynamics, Interpersonal and Group Processes; Happiness, Emotional Intelligence and Authentic Living", venue: "Academic Associate, IIM Ahmedabad" },
+    { type: "teaching", year: 2024, title: "Acted as a Teaching Associate for Organisational Behaviour courses: Psychology-I; Individual Dynamics; Interpersonal and Group Processes; and Happiness, Emotional Intelligence and Authentic Living", venue: "Academic Associate, IIM Ahmedabad" },
     { type: "research", year: 2023, title: "A meta-analysis on the relationship between personality traits and pilot training success and performance" },
     { type: "research", year: 2023, title: "Investigating the lives of university students diagnosed with polycystic ovary syndrome: a qualitative study", venue: "Central University of Tamil Nadu" },
     { type: "writing", year: 2019, title: "Flash Light: an article on the Indian Music Experience museum, Bangalore", venue: "Eureka Publications, Bangalore, India" },
