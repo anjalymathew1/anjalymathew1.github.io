@@ -283,7 +283,7 @@ body.comms .site{display:none}
 </footer>
 
 <script src="photo.js"></script>
-<script src="data.js?v=20261221c"></script>
+<script src="data.js?v=20261221d"></script>
 <script>
 {
   const S = window.SITE;
@@ -358,6 +358,7 @@ body.comms .site{display:none}
     document.body.classList.toggle("comms", h === "#talks");
     document.body.classList.toggle("wk", h === "#work");
     if (h === "#career" || h === "#talks" || h === "#work") scrollTo(0, 0);
+    else { const el = h && document.getElementById(h.slice(1)); if (el) requestAnimationFrame(() => el.scrollIntoView()); }
   };
   addEventListener("hashchange", route);
   document.addEventListener("click", e => { const a = e.target.closest('a[href^="#"]'); if (a && a.getAttribute("href") === location.hash) route(); });
