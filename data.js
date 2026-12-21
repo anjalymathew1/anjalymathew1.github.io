@@ -49,7 +49,7 @@ window.SITE = {
     { type: "teaching", year: 2024, title: "Acted as a Teaching Associate for Organisational Behaviour courses: Psychology-I; Individual Dynamics; Interpersonal and Group Processes; and Happiness, Emotional Intelligence and Authentic Living", venue: "Academic Associate, IIM Ahmedabad" },
     { type: "research", year: 2023, title: "A meta-analysis on the relationship between personality traits and pilot training success and performance", venue: "Research Internship report" },
     { type: "research", year: 2023, title: "Investigating the lives of university students diagnosed with polycystic ovary syndrome: a qualitative study", venue: "M.Sc dissertation, Central University of Tamil Nadu" },
-    { type: "writing", year: 2019, title: "Flash Light: an article on the Indian Music Experience museum, Bangalore", venue: "Eureka Publications, Bangalore, India" },
+    { type: "writing", year: 2019, title: "Published an article on the Indian Music Experience museum, Bangalore, India", venue: "Flashlight magazine, Eureka Publications" },
     { type: "research", year: 2020, title: "Karikku’s role in redefining gender roles", venue: "Presented at Spectrum 2020, Humanities Conference, St Claret College, Bangalore, India." },
     { type: "research", year: 2018, title: "Yama and Hades: a comparative study", venue: "Presented at Claret English Conference 2018, Humanities Conference, St Claret College, Bangalore, India." }
   ],
