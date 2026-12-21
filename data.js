@@ -86,5 +86,5 @@ window.SITE = {
   ],
 
   // Short "Beyond PhD" paragraph near the end of the page.
-  beyond: ["I volunteer with the Monash Graduate Association and have taught school students with Child Rights and You (CRY). I speak Malayalam, English, Hindi and some Tamil. I write ", { label: "blogs", url: "https://youmysunflower.wordpress.com/" }, " and love taking ", { label: "photographs and short videos", url: "https://leepiecom.wordpress.com/" }, "."]
+  beyond: ["I volunteer with the Monash Graduate Association and have taught school students with Child Rights and You (CRY). I speak Malayalam, English, Hindi and some Tamil. I occasionally write ", { label: "blogs", url: "https://youmysunflower.wordpress.com/" }, " and love taking ", { label: "photographs", url: "https://leepiecom.wordpress.com/" }, "."]
 };
