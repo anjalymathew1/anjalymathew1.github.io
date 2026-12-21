@@ -283,7 +283,7 @@ body.comms .site{display:none}
 </footer>
 
 <script src="photo.js"></script>
-<script src="data.js?v=20261221i"></script>
+<script src="data.js?v=20261221j"></script>
 <script>
 {
   const S = window.SITE;
@@ -348,7 +348,7 @@ body.comms .site{display:none}
   $("tl").innerHTML = (S.career || []).map(c => `<li class="${c.kind === "study" ? "study" : ""}">
     <div class="when">${esc(c.from)}${c.to ? " – " + esc(c.to) : ""}</div>
     <div><h3>${esc(c.role)}</h3><div class="org">${esc(c.org)}${c.place ? " · " + esc(c.place) : ""}</div>${c.text ? `<p>${[].concat(c.text).map(t => typeof t === "string" ? esc(t) : t.br ? "<br>" : t.em ? `<em>${esc(t.em)}</em>` : `<a href="${esc(url(t.url))}">${esc(t.label)}</a>`).join("")}</p>` : ""}${c.points ? `<ul class="pts">${c.points.map(p => `<li>${[].concat(p).map(t => typeof t === "string" ? esc(t) : t.br ? "<br>" : t.em ? `<em>${esc(t.em)}</em>` : `<a href="${esc(url(t.url))}">${esc(t.label)}</a>`).join("")}</li>`).join("")}</ul>` : ""}${c.links ? `<div class="ls">${linkList(c.links)}</div>` : ""}</div></li>`).join("");
-  $("bio").textContent = S.beyond || "";
+  $("bio").innerHTML = S.beyond ? paras([S.beyond]).slice(3, -4) : "";
   $("mail").textContent = S.email;
   $("mail").href = "mailto:" + S.email;
   $("soc").innerHTML = linkList(S.links);
